@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+body {
+  background: #fff0f6; /* خلفية بينك فاتح */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* التايمر */
+#timer {
+  font-size: 18px;
+  margin: 20px 0;
+  color: #e75480;
+  font-weight: bold;
+}
+
+/* كل سؤال */
+#questions .question {
+  background: linear-gradient(135deg, #fff, #ffe6f0);
+  border: 1px solid #ffc2d1;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(231, 84, 128, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#questions .question:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(231, 84, 128, 0.2);
+}
+
+#questions .question h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #e75480;
+  font-weight: 600;
+}
+
+.question label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.question input[type="radio"] {
+  accent-color: #e75480; /* لون الراديو بينك */
+}
+
+/* زرار السبمت */
+form button {
+  background: #e75480;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 20px 0;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #ff80a9;
+  transform: translateY(-2px);
+}
+
+/* النتيجة */
+.result {
+  background: #ffe6f0;
+  border: 2px solid #ffc2d1;
+  border-radius: 12px;
+  width: 400px;
+  padding: 25px;
+  margin: auto;
+  margin-top: 40px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(231, 84, 128, 0.2);
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
